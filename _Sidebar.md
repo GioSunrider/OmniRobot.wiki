@@ -1,0 +1,13 @@
+- Home
+- Instalación
+- Guía de inicio rápido
+- Uso
+- Arquitectura
+- API
+- Desarrollo
+- Pruebas
+- Contribuir
+- Roadmap
+- FAQ
+- Resolución de problemas
+- Licencia
